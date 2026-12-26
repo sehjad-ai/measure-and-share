@@ -1,10 +1,11 @@
-# Measure & Share (Stage 1)
+# Measure & Share 
 
 ## Run
 Needs Node 20.9 or newer.
 
     npm install
     npm run typecheck
+    npm test
     npm run dev        # http://localhost:3000
     npm run build      # static site in out/
 
@@ -25,5 +26,8 @@ Commit the generated package-lock.json to lock versions.
 7. Check at 360 px and desktop widths, and with keyboard only.
 
 ## Not built yet
-Calibration and marker, OpenCV.js, segmentation, ONNX, Web Worker, geometry, mask correction,
-WhatsApp and clipboard sharing, PWA, training scripts, automated tests.
+AI segmentation (model, ONNX Runtime Web, Web Worker, training scripts), left/right comparison,
+uncertainty estimates, camera-release tests. The outline is traced by hand.
+
+## Calibration check
+Print public/marker.svg at 100% and confirm the black square is 100 mm. Lay it flat beside a ruler, photograph from above, then tap two ruler marks 200 mm apart. Repeat at several angles and record the error. Accuracy is not yet validated.

@@ -11,7 +11,7 @@ export default function Results() {
   const rows = [
     ["Foot length", show(result?.lengthMm)],
     ["Foot width", show(result?.widthMm)],
-    ["Measurement quality", "Not assessed"],
+    ["Measurement quality", result ? "Not validated (hand-traced)" : "Not assessed"],
     ["Estimated uncertainty", result?.uncertaintyMm == null ? "Not assessed" : `±${result.uncertaintyMm} mm`],
   ];
   return (
